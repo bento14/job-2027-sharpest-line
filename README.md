@@ -1,8 +1,8 @@
 # Your Job in 2027: The Sharpest Line
 
-[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287.svg)](https://make.fun/competitions/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/bento14/job-2027-sharpest-line-v2/rank.svg)](https://make.fun/competitions/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/bento14/job-2027-sharpest-line-v2/reward.svg)](https://make.fun/competitions/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![make.fun · u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/bento14/job-2027-sharpest-line/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/bento14/job-2027-sharpest-line/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
 
 Entry for the make.fun bounty
 [Your Job in 2027: The Sharpest Line](https://make.fun/competitions/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287).
