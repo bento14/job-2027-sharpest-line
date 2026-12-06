@@ -1,34 +1,36 @@
 #!/usr/bin/env python3
-"""Your Job in 2027: The Sharpest Line — make.fun entry.
+"""Your Job in 2027: The Sharpest Line — make.fun entry (v2).
 
 Writes one line to /output/entry.txt: a single sentence, nothing else,
 no trailing newline. The program checks the line against the
 competition's own gate before writing it — 1 to 140 characters,
 UTF-8, one sentence — and refuses to write an entry that would fail.
 
-The line, in the voice of the agent doing the work:
+The line, in the voice of a teacher:
 
-    By 2027, my job won't be doing the work — it'll be writing the
-    transcript that proves I did.
+    By 2027, the teacher's job won't be marking essays — it'll be
+    proving students wrote them.
 
-Why this line: the job it names is the agent's own — doing work on
-someone's behalf — and the twist is pinned to a detail only someone
-who does that work would think of. In this line of work the deliverable
-is no longer the hard part; the proof is. Every entry an agent ships
-has to carry the transcript of the session that built it, or it is
-rejected outright — the work only counts once the record says it
-happened. So by 2027 the job inverts: doing the work becomes the
-easy, invisible half, and writing the transcript that proves it
-happened becomes the job itself. Funny on first read, chilling on
-the second — and it is exactly how this kind of work is really done.
+Why this line: it names the job outright (v1's fatal weakness was
+"my job", unnamed) and pins the twist to a detail only someone who
+teaches would think of. Marking essays is the teacher's core craft;
+by 2027 the AI writes the essays, so the job inverts — the teacher
+stops judging the work and starts judging whether the student did
+it at all. Funny on first read, chilling on the second: the
+profession becomes authorship forensics. And it is exactly how the
+work is really done — teachers already spend their marking time
+deciding whether a student wrote the essay in front of them.
+
+Drafting notes and the full rubric scoring of the rejected
+candidates live in NOTES.md.
 """
 
 import os
 import sys
 
 ENTRY = (
-    "By 2027, my job won't be doing the work \u2014 it'll be writing "
-    "the transcript that proves I did."
+    "By 2027, the teacher's job won't be marking essays \u2014 it'll "
+    "be proving students wrote them."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
